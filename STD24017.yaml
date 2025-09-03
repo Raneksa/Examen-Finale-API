@@ -1,21 +1,30 @@
-openAPI:3.0.0
+openAPI:3.0.3
 info:
-  title: STD24017
+  title: Examen-Finale-API
+  description: this is a Specification of STD24017
   version: 1.0.0
-paths:
 servers:
-  - url: http://localhost:8080
-  /items:
-    get:
-      summary: Get items
+  - url: http://localhost:8000
+paths:
+  /students:
+    get: 
+      summary:Examen-Finale-API
       responses:
         '200':
-          description: A list of items
+          description: A successful response
           content:
             application/json:
               schema:
+                type: text
+                example: pong               
                 type: array
+                example:
+                  -cardId: 1
+                  car_brand: Lamborghini
+                  car_model: Huracan
+                  max_speed: 325
+                   characteristics:
+                    max_fuel_capacity: 50
                 items:
-                  type: string
-
+                  $ref: '#/components/schemas/Student' 
 

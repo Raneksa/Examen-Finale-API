@@ -30,7 +30,7 @@ def get_car(car_id: int):
         "model": "Huracan",
         "characteristics": {
             "maxspeed": 350,
-            "max_fuel_capacity":50
+            "max_fuel_capacity":50 
         }
     }
     return JSONResponse(content=car, status_code=200);
